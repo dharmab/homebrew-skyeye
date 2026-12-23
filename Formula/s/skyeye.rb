@@ -1,7 +1,7 @@
 class Skyeye < Formula
   desc "AI Powered GCI Bot for DCS"
   homepage "https://github.com/dharmab/skyeye"
-  url "https://github.com/dharmab/skyeye.git", tag: "v1.10.1", revision: "493a1d561e50c04b7a712c09ab2a2d7142eb32a5"
+  url "https://github.com/dharmab/skyeye.git", tag: "v1.10.2", revision: "bc3d4025cbfb300e7dcd98473e9bf8c8aaa1363d"
   license "MIT"
   head "https://github.com/dharmab/skyeye.git",
     branch: "main"
